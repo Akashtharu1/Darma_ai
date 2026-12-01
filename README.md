@@ -232,7 +232,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Abhishek** — DermAI Agent Project
+**Abhishek, Akash, Anubhav, Aaryan** — DermAI Agent Project
 
 ---
 
